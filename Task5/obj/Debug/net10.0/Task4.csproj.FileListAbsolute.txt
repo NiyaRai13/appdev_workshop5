@@ -1,0 +1,14 @@
+D:\Week5\Workshop5\Task5\bin\Debug\net10.0\Task4.exe
+D:\Week5\Workshop5\Task5\bin\Debug\net10.0\Task4.deps.json
+D:\Week5\Workshop5\Task5\bin\Debug\net10.0\Task4.runtimeconfig.json
+D:\Week5\Workshop5\Task5\bin\Debug\net10.0\Task4.dll
+D:\Week5\Workshop5\Task5\bin\Debug\net10.0\Task4.pdb
+D:\Week5\Workshop5\Task5\obj\Debug\net10.0\Task4.GeneratedMSBuildEditorConfig.editorconfig
+D:\Week5\Workshop5\Task5\obj\Debug\net10.0\Task4.AssemblyInfoInputs.cache
+D:\Week5\Workshop5\Task5\obj\Debug\net10.0\Task4.AssemblyInfo.cs
+D:\Week5\Workshop5\Task5\obj\Debug\net10.0\Task4.csproj.CoreCompileInputs.cache
+D:\Week5\Workshop5\Task5\obj\Debug\net10.0\Task4.dll
+D:\Week5\Workshop5\Task5\obj\Debug\net10.0\refint\Task4.dll
+D:\Week5\Workshop5\Task5\obj\Debug\net10.0\Task4.pdb
+D:\Week5\Workshop5\Task5\obj\Debug\net10.0\Task4.genruntimeconfig.cache
+D:\Week5\Workshop5\Task5\obj\Debug\net10.0\ref\Task4.dll

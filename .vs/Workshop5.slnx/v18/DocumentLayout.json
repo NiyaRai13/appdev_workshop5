@@ -1,0 +1,309 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Week5\\Workshop5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{44656E01-CD2D-C68B-B81C-1D2A76926419}|Task4\\Task4.csproj|d:\\week5\\workshop5\\task4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44656E01-CD2D-C68B-B81C-1D2A76926419}|Task4\\Task4.csproj|solutionrelative:task4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44656E01-CD2D-C68B-B81C-1D2A76926419}|Task4\\Task3  II.csproj|d:\\week5\\workshop5\\task4\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44656E01-CD2D-C68B-B81C-1D2A76926419}|Task4\\Task3  II.csproj|solutionrelative:task4\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A36E21AC-5E27-824E-ADCA-0E00BD5C010A}|Task3\\Task3.csproj|d:\\week5\\workshop5\\task3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A36E21AC-5E27-824E-ADCA-0E00BD5C010A}|Task3\\Task3.csproj|solutionrelative:task3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A36E21AC-5E27-824E-ADCA-0E00BD5C010A}|Task3\\Task3.csproj|d:\\week5\\workshop5\\task3\\printer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A36E21AC-5E27-824E-ADCA-0E00BD5C010A}|Task3\\Task3.csproj|solutionrelative:task3\\printer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0F1766-B001-4D34-9736-6AE749B10AA3}|Task6\\Task6.csproj|d:\\week5\\workshop5\\task6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0F1766-B001-4D34-9736-6AE749B10AA3}|Task6\\Task6.csproj|solutionrelative:task6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0F1766-B001-4D34-9736-6AE749B10AA3}|Task6\\Task5.csproj|d:\\week5\\workshop5\\task6\\electronicdevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0F1766-B001-4D34-9736-6AE749B10AA3}|Task6\\Task5.csproj|solutionrelative:task6\\electronicdevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D06223C5-1164-A98E-7A4D-A8B3645E86E9}|Task5\\Task4.csproj|d:\\week5\\workshop5\\task5\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D06223C5-1164-A98E-7A4D-A8B3645E86E9}|Task5\\Task4.csproj|solutionrelative:task5\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D06223C5-1164-A98E-7A4D-A8B3645E86E9}|Task5\\Task5.csproj|d:\\week5\\workshop5\\task5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D06223C5-1164-A98E-7A4D-A8B3645E86E9}|Task5\\Task5.csproj|solutionrelative:task5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0F1766-B001-4D34-9736-6AE749B10AA3}|Task6\\Task5.csproj|d:\\week5\\workshop5\\task6\\electronicsstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0F1766-B001-4D34-9736-6AE749B10AA3}|Task6\\Task5.csproj|solutionrelative:task6\\electronicsstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0F1766-B001-4D34-9736-6AE749B10AA3}|Task6\\Task5.csproj|d:\\week5\\workshop5\\task6\\smartphone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0F1766-B001-4D34-9736-6AE749B10AA3}|Task6\\Task5.csproj|solutionrelative:task6\\smartphone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0F1766-B001-4D34-9736-6AE749B10AA3}|Task6\\Task5.csproj|d:\\week5\\workshop5\\task6\\laptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0F1766-B001-4D34-9736-6AE749B10AA3}|Task6\\Task5.csproj|solutionrelative:task6\\laptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09423724-F80F-D652-9B06-B41C54B56293}|Task2\\Task2.csproj|d:\\week5\\workshop5\\task2\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09423724-F80F-D652-9B06-B41C54B56293}|Task2\\Task2.csproj|solutionrelative:task2\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09423724-F80F-D652-9B06-B41C54B56293}|Task2\\Task2.csproj|d:\\week5\\workshop5\\task2\\motorcycle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09423724-F80F-D652-9B06-B41C54B56293}|Task2\\Task2.csproj|solutionrelative:task2\\motorcycle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09423724-F80F-D652-9B06-B41C54B56293}|Task2\\Task2.csproj|d:\\week5\\workshop5\\task2\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09423724-F80F-D652-9B06-B41C54B56293}|Task2\\Task2.csproj|solutionrelative:task2\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F59B2AB-2699-D06C-146E-A9BEBACA8A51}|Task1\\Task1.csproj|d:\\week5\\workshop5\\task1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F59B2AB-2699-D06C-146E-A9BEBACA8A51}|Task1\\Task1.csproj|solutionrelative:task1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09423724-F80F-D652-9B06-B41C54B56293}|Task2\\Task2.csproj|d:\\week5\\workshop5\\task2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09423724-F80F-D652-9B06-B41C54B56293}|Task2\\Task2.csproj|solutionrelative:task2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F59B2AB-2699-D06C-146E-A9BEBACA8A51}|Task1\\Task1.csproj|d:\\week5\\workshop5\\task1\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F59B2AB-2699-D06C-146E-A9BEBACA8A51}|Task1\\Task1.csproj|solutionrelative:task1\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "D:\\Week5\\Workshop5\\Task4\\Teacher.cs",
+              "RelativeDocumentMoniker": "Task4\\Teacher.cs",
+              "ToolTip": "D:\\Week5\\Workshop5\\Task4\\Teacher.cs",
+              "RelativeToolTip": "Task4\\Teacher.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwAkAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T16:10:54.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Week5\\Workshop5\\Task4\\Program.cs",
+              "RelativeDocumentMoniker": "Task4\\Program.cs",
+              "ToolTip": "D:\\Week5\\Workshop5\\Task4\\Program.cs",
+              "RelativeToolTip": "Task4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T04:01:38.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Week5\\Workshop5\\Task3\\Program.cs",
+              "RelativeDocumentMoniker": "Task3\\Program.cs",
+              "ToolTip": "D:\\Week5\\Workshop5\\Task3\\Program.cs",
+              "RelativeToolTip": "Task3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T04:00:49.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Printer.cs",
+              "DocumentMoniker": "D:\\Week5\\Workshop5\\Task3\\Printer.cs",
+              "RelativeDocumentMoniker": "Task3\\Printer.cs",
+              "ToolTip": "D:\\Week5\\Workshop5\\Task3\\Printer.cs",
+              "RelativeToolTip": "Task3\\Printer.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T04:03:00.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Week5\\Workshop5\\Task6\\Program.cs",
+              "RelativeDocumentMoniker": "Task6\\Program.cs",
+              "ToolTip": "D:\\Week5\\Workshop5\\Task6\\Program.cs",
+              "RelativeToolTip": "Task6\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T15:51:57.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Week5\\Workshop5\\Task5\\Program.cs",
+              "RelativeDocumentMoniker": "Task5\\Program.cs",
+              "ToolTip": "D:\\Week5\\Workshop5\\Task5\\Program.cs",
+              "RelativeToolTip": "Task5\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T04:02:06.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "D:\\Week5\\Workshop5\\Task5\\Vehicle.cs",
+              "RelativeDocumentMoniker": "Task5\\Vehicle.cs",
+              "ToolTip": "D:\\Week5\\Workshop5\\Task5\\Vehicle.cs",
+              "RelativeToolTip": "Task5\\Vehicle.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAcwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T15:48:28.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ElectronicDevice.cs",
+              "DocumentMoniker": "D:\\Week5\\Workshop5\\Task6\\ElectronicDevice.cs",
+              "RelativeDocumentMoniker": "Task6\\ElectronicDevice.cs",
+              "ToolTip": "D:\\Week5\\Workshop5\\Task6\\ElectronicDevice.cs",
+              "RelativeToolTip": "Task6\\ElectronicDevice.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA1wBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T15:54:06.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ElectronicsStore.cs",
+              "DocumentMoniker": "D:\\Week5\\Workshop5\\Task6\\ElectronicsStore.cs",
+              "RelativeDocumentMoniker": "Task6\\ElectronicsStore.cs",
+              "ToolTip": "D:\\Week5\\Workshop5\\Task6\\ElectronicsStore.cs",
+              "RelativeToolTip": "Task6\\ElectronicsStore.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T15:55:19.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Smartphone.cs",
+              "DocumentMoniker": "D:\\Week5\\Workshop5\\Task6\\Smartphone.cs",
+              "RelativeDocumentMoniker": "Task6\\Smartphone.cs",
+              "ToolTip": "D:\\Week5\\Workshop5\\Task6\\Smartphone.cs",
+              "RelativeToolTip": "Task6\\Smartphone.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T15:53:28.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Laptop.cs",
+              "DocumentMoniker": "D:\\Week5\\Workshop5\\Task6\\Laptop.cs",
+              "RelativeDocumentMoniker": "Task6\\Laptop.cs",
+              "ToolTip": "D:\\Week5\\Workshop5\\Task6\\Laptop.cs",
+              "RelativeToolTip": "Task6\\Laptop.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T15:53:11.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Motorcycle.cs",
+              "DocumentMoniker": "D:\\Week5\\Workshop5\\Task2\\Motorcycle.cs",
+              "RelativeDocumentMoniker": "Task2\\Motorcycle.cs",
+              "ToolTip": "D:\\Week5\\Workshop5\\Task2\\Motorcycle.cs",
+              "RelativeToolTip": "Task2\\Motorcycle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA+wAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T03:58:41.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Car.cs",
+              "DocumentMoniker": "D:\\Week5\\Workshop5\\Task2\\Car.cs",
+              "RelativeDocumentMoniker": "Task2\\Car.cs",
+              "ToolTip": "D:\\Week5\\Workshop5\\Task2\\Car.cs",
+              "RelativeToolTip": "Task2\\Car.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T03:58:25.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Week5\\Workshop5\\Task1\\Program.cs",
+              "RelativeDocumentMoniker": "Task1\\Program.cs",
+              "ToolTip": "D:\\Week5\\Workshop5\\Task1\\Program.cs",
+              "RelativeToolTip": "Task1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA+wA4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T03:32:01.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "D:\\Week5\\Workshop5\\Task2\\Vehicle.cs",
+              "RelativeDocumentMoniker": "Task2\\Vehicle.cs",
+              "ToolTip": "D:\\Week5\\Workshop5\\Task2\\Vehicle.cs",
+              "RelativeToolTip": "Task2\\Vehicle.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAwBUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T03:56:35.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Week5\\Workshop5\\Task2\\Program.cs",
+              "RelativeDocumentMoniker": "Task2\\Program.cs",
+              "ToolTip": "D:\\Week5\\Workshop5\\Task2\\Program.cs",
+              "RelativeToolTip": "Task2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T03:54:50.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BankAccount.cs",
+              "DocumentMoniker": "D:\\Week5\\Workshop5\\Task1\\BankAccount.cs",
+              "RelativeDocumentMoniker": "Task1\\BankAccount.cs",
+              "ToolTip": "D:\\Week5\\Workshop5\\Task1\\BankAccount.cs",
+              "RelativeToolTip": "Task1\\BankAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T03:49:57.261Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
